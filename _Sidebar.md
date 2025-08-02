@@ -5,7 +5,8 @@
 - [[Attribute Reference]]
 - [[Configuration Examples]]
 - **Packet Capture Analysis**
-  - [[Quantitative Irrigation <0.1 m³/h|Packet-Capture-Analysis/Quantitative-Irrigation-less-than-0.1m3h]]
-  - [[Quantitative Irrigation 0.6 m³/h|Packet-Capture-Analysis/Quantitative-Irrigation-0.6m3h]]
+  - [[Quantitative Irrigation <0.1 m³/h|Packet-Capture-Analysis/Quantitative-Irrigation-less-than-0.1m3]]
+  - [[Quantitative Irrigation 0.6 m³/h|Packet-Capture-Analysis/Quantitative-Irrigation-0.6m3]]
+  - [[Timed Irrigation 0.1 m³/h|Packet-Capture-Analysis/Timed-Irrigation-0.1m3]]
 - [[Troubleshooting and FAQ]]
 - [[Changelog]]
