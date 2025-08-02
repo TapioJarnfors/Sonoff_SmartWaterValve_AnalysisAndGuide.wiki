@@ -1,6 +1,3 @@
-Welcome to the Sonoff_SmartWaterValveAttributeAnalysis wiki!
-# Home
-
 Welcome to the **Sonoff Smart Water Valve Attribute Analysis** Wiki!
 
 # Sonoff Smart Valve - Event Timeline Analysis
