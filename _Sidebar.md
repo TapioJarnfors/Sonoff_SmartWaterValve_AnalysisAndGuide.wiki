@@ -13,7 +13,7 @@
 <!-- Troubleshooting and FAQ temporarily hidden -->
 - **Appendices**
   - [[Wireshark Captures and other related files]]
-<!--    - [[Test Methodology]] -->
 - [[Changelog]]
 - **Others**
 <!--  - [[Low Flow Reporting Versus Normal Flow]] -->
+<!--    - [[Test Methodology]] -->
