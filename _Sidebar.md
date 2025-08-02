@@ -10,5 +10,5 @@
   - [[Timed Irrigation 0.1 m³/h|Packet-Capture-Analysis/Timed-Irrigation-0.1m3]]
   - [[Timed Irrigation 0.3 m³/h|Packet-Capture-Analysis/Timed-Irrigation-0.3m3]]
   - [[Timed Irrigation 0.6 m³/h|Packet-Capture-Analysis/Timed-Irrigation-0.6m3]]
-- [[Troubleshooting and FAQ]]
+<!-- Troubleshooting and FAQ temporarily hidden -->
 - [[Changelog]]
