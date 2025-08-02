@@ -12,7 +12,7 @@
   - [[Timed Irrigation 0.6 m³/h|Packet-Capture-Analysis/Timed-Irrigation-0.6m3]]
 <!-- Troubleshooting and FAQ temporarily hidden -->
 - **Appendices**
-  - [[Wireshark Captures and other related files]]
+  - [[Wireshark Captures and other files]]
 - [[Changelog]]
 - **Others**
 <!--  - [[Low Flow Reporting Versus Normal Flow]] -->
