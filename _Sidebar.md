@@ -1,5 +1,5 @@
 # Sidebar
-
+[[Home]]
 [[Smart Water Valve Attribute Analysis]]
 * [[Event Timeline Analysis]]
 * [[Attribute Reference]]
