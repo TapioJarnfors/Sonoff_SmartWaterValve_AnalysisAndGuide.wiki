@@ -14,7 +14,7 @@
 <!-- Troubleshooting and FAQ temporarily hidden -->
 * **Appendices**
   * [[Wireshark Captures and other files]]
-* [[Changelog]]
+<!--  * [[Changelog]] -->
 * **Others**
 <!--  * [[Low Flow Reporting Versus Normal Flow]] -->
 <!--    * [[Test Methodology]] -->
@@ -23,5 +23,5 @@
 * [[Installation Guide]]
 * [[Basic Converter]]
 * [[Advanced Converter]]
-* [[Troubleshooting]]
+<!--    * [[Troubleshooting]] -->
 * [[References]]
