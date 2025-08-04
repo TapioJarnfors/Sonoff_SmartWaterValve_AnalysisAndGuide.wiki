@@ -58,9 +58,11 @@ Received payload: clusterID=64529 (0xfc11 hex), address=58937 (0xE639 hex), data
 
 ### The screenshot with Wireshark capture + zigbee2mqtt log
 Below the screenshot with Wireshark capture + zigbee2mqtt log with markings of related entries
+
+<img width="1280" height="720" alt="Frame111pptx" src="https://github.com/user-attachments/assets/c0d6f9fa-2aff-429c-9414-cbf0ac81d7b3" />
+
 Upper part is a screenshot from Wireshark captured frame number 111
 Lines on black as following
 * **zh:ember:ezsp:**     This is a low-level log from the Zigbee radio (Ember chip) showing a raw Zigbee message received
 * **zh:controller:**     This is the zigbee-herdsman controller parsing the raw message
 * **z2m:mqtt:**     This is Zigbee2MQTT publishing the processed data to MQTT published data for your smart home system
-
