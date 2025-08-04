@@ -6,7 +6,7 @@ This wiki provides two main resources for advanced users and developers working 
 
 ---
 
-## [Sonoff Smart Valve - Event Timeline Analysis](Sonoff-Smart-Valve---Event-Timeline-Analysis)
+## [Sonoff Smart Valve - Event Timeline Analysis](Smart-Water-Valve-Attribute-Analysis)
 
 This section offers a detailed analysis of the event timeline for the Sonoff Smart Valve, focusing on both quantitative and timed irrigation cycles. The analysis is based on packet captures, highlighting key events and their corresponding attributes.
 
