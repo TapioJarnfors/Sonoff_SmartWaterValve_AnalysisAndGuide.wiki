@@ -54,5 +54,7 @@
    - **`0x5008` / `0x5009` – Configuration Strings:** Written to the valve to set up new irrigation schedules. `0x5008` is for timed, `0x5009` for quantitative. They act as configuration commands and state echoes.
    - **`0x500d` / `0x500e` – Start/End Time:** Unix timestamps for the start and end of each irrigation cycle.
    - **`0x500f` – Cumulative Flow Counter:** Increments steadily during irrigation, tracking total flow over time.
+   - **`0x5011` – Auto close when water shortage:** Automatically shut down the water valve after the water shortage exceeds 30 minutes. Requires firmware version 1.0.4 or later!
+
 
 ---
