@@ -25,4 +25,5 @@
 * [[Advanced Converter]]
 <!--    * [[Troubleshooting]] -->
 * [[References]]
-* [[Notes for further work]]
+* [[toZigbee, fromZigbee]]
+* [[Reporting]]
